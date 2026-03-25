@@ -1,0 +1,97 @@
+:root {
+    --primary-navy: #003087;
+    --secondary-blue: #00A3E0;
+    --accent-green: #22c55e;
+    --accent-orange: #F59E0B;
+    --light-gray: #f8fafc;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, .font-heading {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.bg-navy { background-color: var(--primary-navy); }
+.text-navy { color: var(--primary-navy); }
+.bg-sky { background-color: var(--secondary-blue); }
+.text-sky { color: var(--secondary-blue); }
+.bg-success { background-color: var(--accent-green); }
+.text-success { color: var(--accent-green); }
+.bg-orange { background-color: var(--accent-orange); }
+
+.glass-nav {
+    background: rgba(0, 48, 135, 0.98);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-gradient {
+    background: linear-gradient(to right, rgba(0, 48, 135, 0.9), rgba(0, 48, 135, 0.4)),
+                linear-gradient(to bottom, transparent, rgba(0, 48, 135, 0.7));
+}
+
+.service-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+.star-rating-bar {
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.star-rating-fill {
+    height: 100%;
+    background: var(--accent-orange);
+    border-radius: 5px;
+}
+
+.masonry-grid-item {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .masonry-grid-item {
+        width: calc(50% - 0.75rem);
+    }
+}
+
+@media (min-width: 1024px) {
+    .masonry-grid-item {
+        width: calc(33.333% - 1rem);
+    }
+}
+
+@keyframes float {
+    0% { transform: translate(-50%, 0px); }
+    50% { transform: translate(-50%, -10px); }
+    100% { transform: translate(-50%, 0px); }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.lightbox-overlay {
+    background: rgba(0, 15, 40, 0.95);
+    backdrop-filter: blur(8px);
+}
+
+.review-tag {
+    transition: all 0.2s;
+}
+
+.review-tag:hover {
+    background-color: var(--secondary-blue);
+    color: white;
+}
